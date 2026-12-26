@@ -1,15 +1,15 @@
-"""One percent left, and the tabs are being judged."""
+"""Miso ramen in one line, steam and all."""
 
 import os
 
-LAST = "At 1% I am not dying, I am choosing which of your 47 open tabs deserves to hear my last words, and it is not the work chat."
+RECIPE = "Simmer miso and sesame in rich pork broth, add springy noodles, a jammy egg, chili oil and scallions, then slurp before the steam fogs your glasses."
 
 
-def deliver():
+def plate():
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(LAST + "\n")
+        fh.write(RECIPE + "\n")
 
 
 if __name__ == "__main__":
-    deliver()
+    plate()
