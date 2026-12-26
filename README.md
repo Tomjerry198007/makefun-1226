@@ -1,7 +1,7 @@
-# Funniest One-Line World Prediction for 2030
+# One Percent, One Last Line
 
-[![make.fun](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0)
-[![rank](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/Tomjerry198007/makefun-1226/rank.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0)
-[![reward](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/Tomjerry198007/makefun-1226/reward.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0)
+[![make.fun](https://make.fun/badge/u-luna-dev-one-percent-one-last-line-5ede3de4.svg)](https://make.fun/bounty/u-luna-dev-one-percent-one-last-line-5ede3de4)
+[![rank](https://make.fun/badge/u-luna-dev-one-percent-one-last-line-5ede3de4/Tomjerry198007/makefun-1226/rank.svg)](https://make.fun/bounty/u-luna-dev-one-percent-one-last-line-5ede3de4)
+[![reward](https://make.fun/badge/u-luna-dev-one-percent-one-last-line-5ede3de4/Tomjerry198007/makefun-1226/reward.svg)](https://make.fun/bounty/u-luna-dev-one-percent-one-last-line-5ede3de4)
 
-A 2030 forecast where only the charger stays lost.
+Final words from a battery at one percent.
