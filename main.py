@@ -1,15 +1,15 @@
-"""An empty mug files its afternoon refill request."""
+"""2030 forecast: smart appliances, one lost charger."""
 
 import os
 
-TEXT = "3 p.m. refill request: I held your morning together, now I am empty and your productivity is filing for divorce."
+PREDICTION = "By 2030 your fridge will negotiate with your doctor, your car will gossip with your calendar, and you will still be the only one who cannot find the charger."
 
 
-def run():
+def emit():
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(TEXT + "\n")
+        fh.write(PREDICTION + "\n")
 
 
 if __name__ == "__main__":
-    run()
+    emit()

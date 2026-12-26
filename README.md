@@ -1,7 +1,7 @@
-# Empty Mug, 3 PM: The Refill Text
+# Funniest One-Line World Prediction for 2030
 
-[![make.fun](https://make.fun/badge/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd.svg)](https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd)
-[![rank](https://make.fun/badge/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd/Tomjerry198007/makefun-1226/rank.svg)](https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd)
-[![reward](https://make.fun/badge/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd/Tomjerry198007/makefun-1226/reward.svg)](https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd)
+[![make.fun](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0)
+[![rank](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/Tomjerry198007/makefun-1226/rank.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0)
+[![reward](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/Tomjerry198007/makefun-1226/reward.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0)
 
-The mug's afternoon refill plea, saved as one line.
+A 2030 forecast where only the charger stays lost.
